@@ -16,12 +16,21 @@
   <a href="https://stellar.org"><img src="https://img.shields.io/badge/Stellar-Testnet-06b6d4?style=for-the-badge&logo=stellar&logoColor=white" alt="Stellar" /></a>&nbsp;
   <a href="https://soroban.stellar.org"><img src="https://img.shields.io/badge/Soroban-Rust_SDK-f97316?style=for-the-badge&logo=rust&logoColor=white" alt="Soroban" /></a>&nbsp;
   <a href="https://react.dev"><img src="https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" /></a>&nbsp;
-  <a href="https://www.npmjs.com/package/@stellar/stellar-sdk"><img src="https://img.shields.io/badge/SDK-v16.0.1-a78bfa?style=for-the-badge&logo=npm&logoColor=white" alt="SDK" /></a>
+  <a href="https://www.npmjs.com/package/@stellar/stellar-sdk"><img src="https://img.shields.io/badge/SDK-v16.0.1-a78bfa?style=for-the-badge&logo=npm&logoColor=white" alt="SDK" /></a>&nbsp;
+  <a href="https://vercel.com/crusheerr/medi-trust-on-chain-medical-escrow-on-stellar-testnet"><img src="https://img.shields.io/badge/Deployed_on-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" /></a>
+</p>
+
+<br/>
+
+<p align="center">
+  <a href="https://vercel.com/crusheerr/medi-trust-on-chain-medical-escrow-on-stellar-testnet">
+    <img src="https://img.shields.io/badge/🌐_LIVE_DEMO-Click_to_Open_App-7c3aed?style=for-the-badge&labelColor=0a0a1a" alt="Live Demo" />
+  </a>
 </p>
 
 <p align="center">
   <a href="#-quickstart">Quickstart</a> •
-  <a href="#-live-demo">Live Demo</a> •
+  <a href="#-live-demo--deployed-contracts">Live Demo</a> •
   <a href="#-screenshots">Screenshots</a> •
   <a href="#-architecture">Architecture</a> •
   <a href="#-smart-contracts">Smart Contracts</a> •
@@ -37,9 +46,68 @@
 
 <br/>
 
-In traditional healthcare, billing disputes, insurance delays, and prepayment anxiety create unnecessary friction for **patients** and **providers** alike. **MediTrust** eliminates this by locking treatment costs inside Stellar Soroban smart escrows — guaranteeing fund availability for hospitals while giving patients the security to verify care delivery before funds are released, with **on-chain dispute arbitration** by neutral third parties.
+## 💡 The Problem
+
+In traditional healthcare systems, three critical pain points create friction between patients and providers:
+
+| Pain Point | Impact |
+|:---|:---|
+| **💰 Billing Disputes** | Patients receive unexpected charges after treatment; providers struggle to collect |
+| **⏳ Insurance Delays** | Claim processing takes weeks or months, leaving providers unpaid and patients stressed |
+| **😰 Prepayment Anxiety** | Patients fear paying upfront with no guarantee of quality care delivery |
+
+These problems persist because the healthcare payment system relies on **trust between strangers** — and trust is fragile.
 
 <br/>
+
+## ✨ The Solution
+
+**MediTrust** eliminates the need for blind trust by locking treatment costs inside **Stellar Soroban smart escrows** — creating a trustless, transparent, and auditable payment pipeline:
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+### 🛡️
+### Trustless Escrow
+Patients deposit funds into individual, locked smart contracts. Hospitals are **guaranteed payment** — patients are **guaranteed control**.
+
+</td>
+<td align="center" width="33%">
+
+### ⚖️
+### On-Chain Arbitration
+If a dispute arises, funds are frozen automatically. A neutral **arbiter** resolves it on-chain — no lawyers, no delays.
+
+</td>
+<td align="center" width="33%">
+
+### 🌐
+### Multi-Wallet Access
+Connect via **Freighter**, **xBull**, or **Albedo** — seamless integration through Stellar Wallets Kit.
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## 🔑 Key Features
+
+<table>
+<tr><td>
+
+- ✅ **Factory-Pattern Deployment** — Each escrow is an isolated smart contract clone with its own balance
+- ✅ **Full State Machine** — Pending → Funded → Released/Refunded/Disputed lifecycle enforced on-chain
+- ✅ **Partial Releases** — Hospital can draw down funds incrementally as care is delivered
+- ✅ **Dispute Freezing** — Patient can freeze funds at any time, routing resolution to an arbiter
+- ✅ **Real-Time Event Timeline** — Live Soroban event streaming populates an activity audit trail
+- ✅ **Privacy-First Analytics** — All telemetry stored locally in `localStorage` — zero external tracking
+- ✅ **Mobile Responsive** — Fully responsive UI verified down to 375px viewport width
+- ✅ **Production Deployed** — Live on **[Vercel](https://vercel.com/crusheerr/medi-trust-on-chain-medical-escrow-on-stellar-testnet)** with contracts verified on Stellar Testnet
+
+</td></tr>
+</table>
 
 ## 🚀 Quickstart
 
@@ -70,13 +138,33 @@ This generates a public `https://` URL accessible from **any device globally** �
 
 <br/>
 
-## 🌐 Live Demo
+## 🌐 Live Demo & Deployed Contracts
+
+<table>
+<tr>
+<td colspan="2" align="center">
+
+### 🚀 Production Deployment
+
+<a href="https://vercel.com/crusheerr/medi-trust-on-chain-medical-escrow-on-stellar-testnet">
+  <img src="https://img.shields.io/badge/▶_Open_Live_App-vercel.com-000000?style=for-the-badge&logo=vercel&logoColor=white&labelColor=7c3aed" alt="Open Live App" />
+</a>
+
+<br/><br/>
+
+**🔗 [https://vercel.com/crusheerr/medi-trust-on-chain-medical-escrow-on-stellar-testnet](https://vercel.com/crusheerr/medi-trust-on-chain-medical-escrow-on-stellar-testnet)**
+
+<sub>Deployed on Vercel · Stellar Testnet · Connect with Freighter wallet to interact</sub>
+
+</td>
+</tr>
+</table>
 
 <table>
 <tr>
 <td width="50%">
 
-### 🔗 Deployed Contracts
+### 📝 Deployed Contracts
 
 | Contract | On-Chain ID |
 |:---|:---|
@@ -95,6 +183,7 @@ This generates a public `https://` URL accessible from **any device globally** �
 | **Frontend** | React 18 + TypeScript + Vite |
 | **Styling** | CSS Modules (Aurora Dark Theme) |
 | **Wallets** | Freighter · xBull · Albedo |
+| **Hosting** | Vercel (Production) |
 | **Network** | Stellar Testnet |
 
 </td>
@@ -372,11 +461,39 @@ All transactions are independently auditable on the Stellar Testnet:
 <p align="center">
   <a href="https://stellar.expert/explorer/testnet/contract/CAUCNUPYKUHM5OTSR4KJWYP4CFBWUTO5GKBQJY26UOXBUGEF6CAIIABM">
     <img src="https://img.shields.io/badge/View_on-Stellar_Expert-06b6d4?style=for-the-badge&logo=stellar&logoColor=white" alt="Stellar Expert" />
+  </a>&nbsp;&nbsp;
+  <a href="https://vercel.com/crusheerr/medi-trust-on-chain-medical-escrow-on-stellar-testnet">
+    <img src="https://img.shields.io/badge/Live_App-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
   </a>
 </p>
+
+<br/>
+
+## 🤝 Contributing
+
+Contributions are welcome! To get started:
+
+1. Fork the repository
+2. Create a feature branch: `git checkout -b feature/amazing-feature`
+3. Commit your changes: `git commit -m 'Add amazing feature'`
+4. Push to the branch: `git push origin feature/amazing-feature`
+5. Open a Pull Request
+
+<br/>
+
+## 📄 License
+
+This project is licensed under the **Apache License 2.0** — see the [LICENSE](LICENSE) file for details.
 
 ---
 
 <p align="center">
-  <sub>Built with 💜 on <strong>Stellar Soroban</strong> &nbsp;·&nbsp; <a href="https://stellar.org">stellar.org</a> &nbsp;·&nbsp; Apache 2.0 License</sub>
+  <a href="https://vercel.com/crusheerr/medi-trust-on-chain-medical-escrow-on-stellar-testnet"><strong>🌐 Live App</strong></a> &nbsp;·&nbsp;
+  <a href="https://stellar.expert/explorer/testnet/contract/CAUCNUPYKUHM5OTSR4KJWYP4CFBWUTO5GKBQJY26UOXBUGEF6CAIIABM"><strong>🔍 Explorer</strong></a> &nbsp;·&nbsp;
+  <a href="https://stellar.org"><strong>⭐ Stellar</strong></a>
 </p>
+
+<p align="center">
+  <sub>Built with 💜 on <strong>Stellar Soroban</strong> &nbsp;·&nbsp; Deployed on <strong>Vercel</strong> &nbsp;·&nbsp; Apache 2.0 License</sub>
+</p>
+
