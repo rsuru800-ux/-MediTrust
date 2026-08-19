@@ -1,0 +1,102 @@
+.button {
+  background: var(--gradient-primary);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius-full);
+  padding: var(--space-8) var(--space-20);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-base);
+  box-shadow: var(--shadow-button);
+  white-space: nowrap;
+  animation: glow 3s ease-in-out infinite;
+}
+
+.button:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-button-hover);
+}
+
+.connecting {
+  opacity: 0.8;
+  cursor: not-allowed;
+  animation: none;
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+}
+
+.spinner {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Connected State */
+.connectedContainer {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+}
+
+.walletDetails {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  background: var(--bg-glass);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  border-radius: var(--radius-full);
+  padding: var(--space-6) var(--space-12);
+}
+
+.indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent-emerald);
+  box-shadow: 0 0 8px var(--accent-emerald);
+  animation: dotPulse 2s ease-in-out infinite;
+}
+
+.publicKey {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  color: var(--text-primary);
+}
+
+.walletName {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.disconnectButton {
+  background: rgba(244, 63, 94, 0.1);
+  border: 1px solid rgba(244, 63, 94, 0.2);
+  color: var(--accent-rose-light);
+  border-radius: var(--radius-full);
+  padding: var(--space-6) var(--space-12);
+  font-size: 12px;
+  font-family: 'Space Grotesk', sans-serif;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.disconnectButton:hover {
+  background: rgba(244, 63, 94, 0.2);
+}
+
+@media (max-width: 768px) {
+  .walletName { display: none; }
+  .disconnectButton { display: none; }
+}
